@@ -1,0 +1,51 @@
+@import url('https://googleapis.com');
+
+.md-typeset {
+  font-family: 'Source Serif 4', Georgia, serif;
+  line-height: 1.65;
+}
+
+.page-num {
+  display: inline-block;
+  font-family: var(--md-code-font-family);
+  font-size: 0.72em;
+  line-height: 1.2;
+  color: var(--md-default-fg-color--light);
+  background-color: var(--md-default-fg-color--lightest);
+  padding: 0.1em 0.4em;
+  margin: 0 0.25em;
+  border-radius: 3px;
+  vertical-align: baseline;
+  user-select: none;
+  scroll-margin-top: 5rem;
+}
+
+.md-typeset hr {
+  border: none;
+  height: auto;
+  text-align: center;
+  margin: 2em 0;
+  overflow: visible;
+}
+
+.md-typeset hr::after {
+  content: "✽";
+  font-size: 1.0em;
+  color: var(--md-default-fg-color--light);
+  letter-spacing: 0.25em;
+}
+
+.md-typeset .footnote > hr {
+  border: none;
+  border-top: 2px solid var(--md-default-fg-color--lightest);
+  margin: 2.5em 0 1.5em 0;
+  text-align: left;
+}
+
+.md-typeset .footnote > hr::after {
+  content: none;
+}
+
+:target {
+  background-color: color-mix(in srgb, var(--md-accent-fg-color) 25%, transparent);
+}
