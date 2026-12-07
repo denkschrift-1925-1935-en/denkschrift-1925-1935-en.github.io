@@ -1,0 +1,54 @@
+site_name: Memorandum of the Years 1925–1935
+site_url: https://denkschrift-1925-1935-en.github.io/
+site_description: A digital version of the primary historical document originally compiled and privately printed for members in 1935.
+theme:
+  name: material
+  custom_dir: overrides
+  font:
+    text: Source Serif 4
+    code: JetBrains Mono
+  palette:
+    - scheme: default
+      primary: indigo
+      toggle:
+        icon: material/brightness-7
+        name: Switch to dark mode
+    - scheme: slate
+      primary: indigo
+      toggle:
+        icon: material/brightness-4
+        name: Switch to light mode
+  features:
+    - navigation.footer
+    - navigation.instant
+    - navigation.tracking
+    - navigation.top
+    - toc.follow
+    - search.suggest
+    - search.highlight
+
+markdown_extensions:
+  - footnotes
+  - attr_list
+  - toc:
+      permalink: true
+
+nav:
+  - Overview: index.md
+  - Foreword: 00-foreword.md
+  - 1. The Year 1925: 01-the-year-1925.md
+  - 2. The Crisis in January and February 1926: 02-the-crisis-in-january-and-february-1926.md
+  - 3. Some Necessary Explanations: 03-some-necessary-explanations.md
+  - 4. The Years 1926 and 1927: 04-the-years-1926-and-1927.md
+  - 5. The Years 1928 and 1929: 05-the-years-1928-and-1929.md
+  - 6. The Year 1930: 06-the-year-1930.md
+  - 7. The Years 1931–1933: 07-the-years-1931-1933.md
+  - 8. The Year 1934: 08-the-year-1934.md
+  - Conclusion: 09-conclusion.md
+
+extra_css:
+  - stylesheets/extra.css
+
+plugins:
+  - search
+  - privacy

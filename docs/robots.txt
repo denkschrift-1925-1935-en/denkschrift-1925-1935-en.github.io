@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://denkschrift-1925-1935-en.github.io/sitemap.xml
